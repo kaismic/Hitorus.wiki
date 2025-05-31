@@ -1,1 +1,1 @@
-# Hitorus
+# Welcome to the Hitorus wiki!
